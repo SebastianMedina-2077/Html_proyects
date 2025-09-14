@@ -3,79 +3,76 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dashboard Cyberpunk - Sistema UTP</title>
-
-  <!-- Google Fonts para estilo cyberpunk -->
-  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
-
-  <!-- Enlace al archivo CSS externo -->
+  <title>Sistema de Ventas - TienditaYeny</title>
+  <link rel="stylesheet" href="../css/Estilo.css">
   <link rel="stylesheet" href="../css/Principal.css">
 </head>
 <body>
+<!-- Header -->
 <header class="header">
-  <div class="logo-section">
-    <img src="../img/utp.png"
-         alt="Logo UTP"
-         onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjUiIGhlaWdodD0iNjUiIHZpZXdCb3g9IjAgMCA2NSA2NSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjY1IiBoZWlnaHQ9IjY1IiByeD0iOCIgZmlsbD0iIzBhMGEwYSIgc3Ryb2tlPSIjMDBmZmZmIiBzdHJva2Utd2lkdGg9IjMiLz4KPHR0ZXh0IHg9IjMyLjUiIHk9IjQwIiBmb250LWZhbWlseT0iT3JiaXRyb24sIG1vbm9zcGFjZSIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9ImJvbGQiIGZpbGw9IiMwMGZmZmYiIHRleHQtYW5jaG9yPSJtaWRkbGUiPlVUUDwvdGV4dD4KPGNpcmNsZSBjeD0iMTUiIGN5PSIxNSIgcj0iMyIgZmlsbD0iI2ZmMDA4MCIvPgo8Y2lyY2xlIGN4PSI1MCIgY3k9IjE1IiByPSIzIiBmaWxsPSIjMzlmZjE0Ii8+CjxjaXJjbGUgY3g9IjE1IiBjeT0iNTAiIHI9IjMiIGZpbGw9IiNiMzQ3ZDkiLz4KPGNpcmNsZSBjeD0iNTAiIGN5PSI1MCIgcj0iMyIgZmlsbD0iI2ZmNjYwMCIvPgo8L3N2Zz4K'; this.onerror=null;">
-  </div>
-
-  <div class="nav-section">
-    <div class="nav-buttons">
-      <button class="nav-btn" onclick="navigateTo('dashboard')" data-text="DASHBOARD">
-        <span>DASHBOARD</span>
-      </button>
-      <button class="nav-btn" onclick="navigateTo('usuarios')" data-text="USERS">
-        <span>USUARIOS</span>
-      </button>
-      <button class="nav-btn" onclick="navigateTo('reportes')" data-text="REPORTS">
-        <span>REPORTES</span>
-      </button>
-      <button class="nav-btn" onclick="navigateTo('configuracion')" data-text="CONFIG">
-        <span>CONFIG</span>
-      </button>
+  <div class="header-content">
+    <div class="logo">
+      <img src="../img/logotienda.png" alt="Juguetes Yeny" class="logo-img">
+      <h1>TienditaYeny</h1>
     </div>
-
-    <div class="user-section">
-      <span class="user-name">ADMINISTRADOR</span>
-      <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
-           alt="Usuario"
-           class="user-avatar"
-           onclick="toggleUserMenu()"
-           onerror="this.src='data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDUiIGhlaWdodD0iNDUiIHZpZXdCb3g9IjAgMCA0NSA0NSIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjIuNSIgY3k9IjIyLjUiIHI9IjIyLjUiIGZpbGw9IiMwYTBhMGEiIHN0cm9rZT0iI2ZmMDA4MCIgc3Ryb2tlLXdpZHRoPSIzIi8+CjxwYXRoIGQ9Ik0yMi41IDIyQzI2LjA4OTkgMjIgMjkgMTkuMDg5OSAyOSAxNS41QzI5IDExLjkxMDEgMjYuMDg5OSA5IDIyLjUgOUMxOC45MTAxIDkgMTYgMTEuOTEwMSAxNiAxNS41QzE2IDE5LjA4OTkgMTguOTEwMSAyMiAyMi41IDIyWiIgZmlsbD0iI2ZmMDA4MCIvPgo8cGF0aCBkPSJNMzYgMzZDMzYgMjguNTQzIDMwLjA0NSAyMi41IDIyLjUgMjIuNUMxNC45NTUgMjIuNSA5IDI4LjU0MyA5IDM2SDE2SDE2LjVIMjlIMzZaIiBmaWxsPSIjZmYwMDgwIi8+Cjwvc3ZnPgo='; this.onerror=null;">
-    </div>
+    <nav class="nav">
+      <a href="#" class="nav-link">Dashboard</a>
+      <a href="#" class="nav-link">Inventario</a>
+      <a href="#" class="nav-link">Reportes</a>
+      <a href="#" class="nav-link">Cerrar Sesión</a>
+    </nav>
   </div>
 </header>
 
+<!-- Main Content -->
 <main class="main-content">
-  <div class="welcome-card">
-    <h1>SISTEMA UTP 2077</h1>
-    <p>// NEURAL INTERFACE ACTIVADO // Panel de administración cuántico para control total del sistema. Acceso autorizado: NIVEL_ADMIN. Protocolos de seguridad: ACTIVOS //</p>
-  </div>
+  <div class="sales-container">
+    <div class="sales-header">
+      <h2>Sistema de Ventas</h2>
+      <p style="color: #e0e0e0; margin-bottom: 1rem;">Gestiona las ventas de productos de manera eficiente</p>
 
-  <div class="content-grid">
-    <div class="content-card">
-      <h3>⚡ DASHBOARD</h3>
-      <p>// Monitoreo en tiempo real de métricas del sistema, análisis de datos neurales y estadísticas de rendimiento cuántico. Estado: ONLINE //</p>
+      <div class="search-bar">
+        <input type="text" class="search-input" placeholder="Buscar productos..." id="searchInput">
+        <button class="filter-btn active" data-category="todos">Todos</button>
+        <button class="filter-btn" data-category="juguetes">Juguetes</button>
+        <button class="filter-btn" data-category="educativos">Educativos</button>
+        <button class="filter-btn" data-category="peluches">Peluches</button>
+        <button class="filter-btn" data-category="electronicos">Electrónicos</button>
+      </div>
     </div>
 
-    <div class="content-card">
-      <h3>🤖 GESTIÓN USUARIOS</h3>
-      <p>// Control de acceso biométrico, gestión de permisos neurales y configuración de interfaces de usuario. Usuarios activos: MONITOREANDO //</p>
-    </div>
-
-    <div class="content-card">
-      <h3>📊 REPORTES</h3>
-      <p>// Generación automática de informes cuánticos, análisis predictivo y métricas de rendimiento del sistema. Procesando datos... //</p>
-    </div>
-
-    <div class="content-card">
-      <h3>⚙️ CONFIGURACIÓN</h3>
-      <p>// Parámetros del núcleo del sistema, configuraciones de seguridad avanzada y calibración de interfaces neurales. Acceso restringido //</p>
+    <div class="products-grid" id="productsGrid">
+      <!-- Los productos se cargarán dinámicamente -->
     </div>
   </div>
 </main>
 
-<!-- Script JavaScript -->
-<script src="script.js"></script>
+<!-- Cart Toggle Button -->
+<button class="cart-toggle" onclick="toggleCart()">
+  🛒
+  <span class="cart-badge" id="cartBadge">0</span>
+</button>
+
+<!-- Cart Sidebar -->
+<div class="cart-sidebar" id="cartSidebar">
+  <div class="cart-header">
+    <h3 class="cart-title">Carrito de Ventas</h3>
+    <button class="close-cart" onclick="toggleCart()">×</button>
+  </div>
+  <div id="cartItems"></div>
+  <div class="cart-total">
+    <div class="total-amount">Total: S/. <span id="totalAmount">0.00</span></div>
+    <button class="checkout-btn" onclick="checkout()">Procesar Venta</button>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-content">
+    <p>&copy; 2025 Juguetes Yeny. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<script src="../js/Carrito.js"></script>
+
 </body>
 </html>

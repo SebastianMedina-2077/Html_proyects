@@ -22,12 +22,11 @@ body {
   color: #e0e0e0;
 }
 
-/* Header */
 .header {
   background: rgba(23, 23, 23, 0.6);
   backdrop-filter: blur(15px);
   border-bottom: 1px solid rgba(59, 130, 246, 0.3);
-  padding: 1rem 0;
+  padding: 0.8rem 0; /* Aumenta un poco el padding vertical */
   position: fixed;
   width: 100%;
   top: 0;
@@ -41,7 +40,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 0 2rem;
+  padding: 0 1rem;
 }
 
 .logo h1 {
@@ -82,7 +81,7 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 120px 2rem 2rem;
+  padding: 130px 2rem 2rem;
   min-height: calc(100vh - 60px);
 }
 
@@ -348,14 +347,13 @@ footer {
 
 @media (max-width: 480px) {
   .logo-img {
-    max-width: 35px;
-    max-height: 35px;
+    height: 2.2rem;
   }
 }
 
 .logo-img {
-  height: 2.5rem; /* Se ajusta al tamaño del texto del h1 */
-  width: auto; /* Mantiene proporción automáticamente */
+  height: 3.5rem;
+  width: auto;
   object-fit: contain;
   border-radius: 8px;
   filter: drop-shadow(0 0 8px rgba(59, 130, 246, 0.3));
@@ -365,7 +363,8 @@ footer {
 .logo {
   display: flex;
   align-items: center;
-  gap: 0.8rem; /* Espacio entre imagen y texto */
+  gap: 0.5rem; /* Reduce el gap para que esté más pegado */
+  margin-left: 0.5rem; /* Un pequeño margen izquierdo para que no esté completamente pegado */
 }
 
 .logo-img:hover {
